@@ -26,11 +26,3 @@ The IS-ICA analysis consists of eight main MATLAB scripts, which are executed in
 | `m8_select_centroid_show.m`         | Selects centroid components from eligible clusters and collects their spatial maps as the final IS-ICA components for the current round. |
 
 IS-ICA uses an iterative procedure to progressively estimate additional functional components. In Round 1, `m1_regress_out_parcel.m` is skipped, and `m2_nii2mat.m` is applied directly to the original fMRI data. In subsequent rounds, `m1_regress_out_parcel.m` removes highly repeatable components identified in the previous rounds from the original data, and the resulting residual data are processed by `m2_nii2mat.m`. The remaining scripts (`m3`–`m8`) are repeated in each round. If no highly repeatable components are identified in `m3_Seed_creation.m`, the IS-ICA algorithm terminates.
-
-
-
-## Citation
-
-If you use this code in your research, please cite the associated publication:
-
-[Add reference here]
